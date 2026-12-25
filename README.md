@@ -2,18 +2,15 @@
 
 **What factors affect the positive review rate of Steam games?**
 
-An exploratory data analysis of 122,611 Steam games, looking at how price, genre, average playtime and DLC count relate to how positively players review a game.
+An exploratory data analysis of Steam games, looking at how price, genre, average playtime and DLC count relate to how positively players review a game.
 
 ## Key findings
 
-1. **Higher price = lower positive rate** — players expect more from expensive games, and judge them more harshly.
-2. **Casual and Indie games have the highest positive rate (~77.8%)**, while Racing and Simulation games sit at the bottom (~73–74%).
-3. **Average playtime has almost no correlation with positive rate (r = -0.01)** — playing a game longer does not mean rating it better.
-4. **Games with 20+ DLCs have the highest positive rate (~83%)** — most plausibly because well-liked games keep receiving content support (reverse causality), not because DLCs mechanically cause good reviews.
+Being recomputed: an earlier version misread the CSV columns, so its results are withdrawn.
 
 ## Data source
 
-- Kaggle — **Steam Games Dataset** (122,611 games). One row per game, including price, positive/negative review counts, genres, average playtime and DLC count.
+- Kaggle — **Steam Games Dataset**. One row per game, including price, positive/negative review counts, genres, average playtime and DLC count.
 - The data file (`games.csv`, ~large) is not stored in this repository. Download it from the dataset page on Kaggle and place it next to the notebook before running (see *How to run*).
 
 ## Method
@@ -43,7 +40,7 @@ All charts are generated inside the notebook (`steam_analysis.ipynb`):
 
 ## Limitations
 
-- Everything here is correlational; no causal claims are made (see the DLC discussion above).
+- Everything here is correlational; no causal claims are made.
 - The main sections do not require a minimum number of reviews; Section 7 quantifies how much that matters.
 - Price grouping stops at $100, so extreme price outliers are outside the grouped chart.
 
